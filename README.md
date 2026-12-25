@@ -8,6 +8,7 @@ Python, Django, React.js, JavaScript, HTML, CSS, MySQL, Git/GitHub
 
 ## Projects
 
+- **Student Management System** — Django & MySQL CRUD application with authentication and dashboard: https://github.com/balahardik05-cloud/django-student-management
 - **E-Commerce Website**
 - **Personal Portfolio Website** — https://myportfolio-eight-henna-71.vercel.app/
 
