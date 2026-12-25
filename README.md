@@ -18,5 +18,5 @@ Python, Django, React.js, JavaScript, HTML, CSS, MySQL, Git/GitHub
 ## Contact
 
 - Email: balahardik05@gmail.com
-- LinkedIn: https://www.linkedin.com/in/balasubramani-d-5a2b01398/
+- LinkedIn: https://www.linkedin.com/in/balasubramani-d-a3768a288/
 - Portfolio: https://myportfolio-eight-henna-71.vercel.app/
